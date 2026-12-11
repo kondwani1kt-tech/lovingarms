@@ -19,9 +19,9 @@
     <div class="prose">
       <div class="eyebrow">Our story and mission</div>
       <h2>Starting with the person, not a checklist.</h2>
-      <p>Families often contact us at a crossroads: a parent needs more help, a spouse is tired, or a loved one is coming home after a change in health. Our role is to listen first, explain what we can discuss and be honest about what still needs to be confirmed.</p>
-      <p>Our focus is non-medical support that helps people maintain comfort, routines and independence, alongside practical communication for the family members around them.</p>
-      <p>We are careful with language: a conversation is not a promise of service, coverage or authorization. We would rather give a realistic answer than an optimistic one we cannot stand behind.</p>
+      <p>Loving Arms Home Care, SPC was founded by Twaambo Chakatazya, who brings four years of hands-on experience as a Certified Nursing Assistant. That experience shaped a simple belief: people deserve to feel safe, respected, and heard when they receive care.</p>
+      <p>Based in Washington, we are a fully licensed non-medical home care agency serving individuals and families across King and Pierce Counties. Our goal is to help older adults and people with disabilities stay independent at home through support with everyday activities such as personal care, meal preparation, companionship, and light housekeeping.</p>
+      <p>We know that welcoming a caregiver into your home is a personal decision. We believe good care starts with listening to what matters to you, respecting your routines, and helping you stay involved in decisions about your daily life. We are also honest about what can be provided and confirm the details before care begins.</p>
       <a class="btn btn-primary" href="{{ route('contact') }}">Talk with our team</a>
     </div>
     <div class="panel">
@@ -53,7 +53,7 @@
       <article class="card"><div class="card-icon" aria-hidden="true">＋</div><h3>Collaboration</h3><p>We include the client or authorized representative in planning.</p></article>
       <article class="card"><div class="card-icon" aria-hidden="true">☕</div><h3>Community</h3><p>We focus our attention on families and facilities in our local service area.</p></article>
     </div>
-    <div class="notice page-notice"><strong>Current business status:</strong> Our licensing application has been submitted and is awaiting approval. Loving Arms Home Care, SPC is not currently represented as licensed or approved to provide regulated home care services or to participate in Medicaid. Services and staffing assignments will begin only when all applicable licensing, registrations, contracts and authorizations are in place.</div>
+    <div class="notice page-notice"><strong>Current business status:</strong> Loving Arms Home Care, SPC is fully licensed to provide non-medical home care services in Washington. Services and staffing assignments begin only when the right fit, schedule, and any applicable authorizations or care requirements are confirmed with the client or authorized representative.</div>
   </div>
 </section>
 

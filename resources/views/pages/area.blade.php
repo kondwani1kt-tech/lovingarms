@@ -38,7 +38,7 @@
       <h2>Local support, practical questions.</h2>
       <p>We focus on {{ config('loving.service_area') }}. Families in {{ $area['name'] }} can ask about non-medical topics such as personal care, companionship, daily living support, respite planning and care coordination.</p>
       <p>Nearby communities we can discuss include {{ $area['nearby'] }}. Send your city or ZIP code in the inquiry form and we will confirm whether your location is within the service area we can discuss.</p>
-      <p>Our licensing application is awaiting approval. Services begin only when required approvals, staffing and authorizations are in place.</p>
+      <p>Loving Arms Home Care, SPC is fully licensed. Services begin only when the right fit, schedule, and any applicable authorizations or care requirements are in place.</p>
       <a class="btn btn-primary" href="{{ route('contact') }}">Ask about care in {{ $area['name'] }}</a>
     </div>
     <div class="panel">

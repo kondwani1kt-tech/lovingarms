@@ -188,8 +188,8 @@ return [
             'answer' => 'We discuss non-medical home care topics such as personal care, companionship, daily living support, respite planning and care coordination. Availability depends on assessment, staffing and applicable requirements.',
         ],
         [
-            'question' => 'Are you currently licensed?',
-            'answer' => 'Our licensing application has been submitted and is awaiting approval. We do not currently represent Loving Arms as licensed or approved to provide regulated home care services or to participate in Medicaid. Services begin only when all required approvals, registrations and authorizations are in place.',
+            'question' => 'Are you licensed?',
+            'answer' => 'Yes. Loving Arms Home Care, SPC is fully licensed to provide non-medical home care services in Washington. We are not currently a Medicaid-participating provider, and services begin only when the right fit, schedule, and any applicable authorizations or care requirements are confirmed.',
         ],
         [
             'question' => 'How does home care start?',

@@ -123,7 +123,7 @@
       <div><h4>Locations</h4><div class="foot-links">@foreach(config('loving.areas') as $slug => $area)<a href="{{ route('areas.show', $slug) }}">{{ $area['name'] }}</a>@endforeach</div></div>
     </div>
     <div class="copyright"><span>© {{ date('Y') }} {{ config('loving.company') }}. All rights reserved.</span><span><a href="{{ route('privacy') }}">Privacy</a> · <a href="{{ route('privacy-practices') }}">Privacy practices</a> · <a href="{{ route('terms') }}">Terms</a> · <a href="{{ route('accessibility') }}">Accessibility</a></span></div>
-    <div class="copyright"><span>Information on this website is general and does not guarantee service availability, coverage, licensing status or authorization.</span><span>Our licensing application is awaiting approval.</span></div>
+        <div class="copyright"><span>Information on this website is general and does not guarantee service availability, coverage, or authorization.</span><span>Loving Arms Home Care, SPC is fully licensed.</span></div>
   </div>
 </footer>
 <script>

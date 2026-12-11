@@ -93,7 +93,7 @@
       <div>
         <div class="eyebrow">A thoughtful first step</div>
         <h2>Tell us what you are noticing.</h2>
-        <p>We will listen, explain next-step requirements and confirm what can be provided before anything begins. Our licensing application is awaiting approval.</p>
+        <p>We will listen, explain next steps, and confirm what can be provided before anything begins. Loving Arms Home Care, SPC is fully licensed.</p>
       </div>
       <a class="btn btn-light" href="{{ route('contact') }}">Request a consultation</a>
     </div>

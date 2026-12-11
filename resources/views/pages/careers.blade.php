@@ -44,7 +44,7 @@
         <li>Availability, service area and scheduling questions</li>
         <li>Pay, scheduling details and benefit information shared during screening and confirmed before any assignment</li>
       </ul>
-      <div class="notice page-notice">Submitting an interest application does not create an offer of employment. Our licensing application is awaiting approval, and assignments begin only when all requirements are in place.</div>
+      <div class="notice page-notice">Submitting an interest application does not create an offer of employment. Loving Arms Home Care, SPC is fully licensed, and assignments begin only when all requirements are in place.</div>
     </div>
     <div class="panel">
       <div class="eyebrow">Three steps</div>

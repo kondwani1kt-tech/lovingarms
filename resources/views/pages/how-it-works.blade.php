@@ -22,7 +22,7 @@
       <div class="process-item"><div class="process-num">03</div><h3>Agree on the plan</h3><p>Schedule, caregiver match, communication and service terms are reviewed with the client or authorized representative before care begins.</p></div>
       <div class="process-item"><div class="process-num">04</div><h3>Review and adjust</h3><p>Once support begins, agreed check-ins and reviews keep the plan aligned with changing needs and preferences.</p></div>
     </div>
-    <div class="notice page-notice"><strong>Important:</strong> a conversation does not guarantee service availability, licensing status, coverage or authorization. Our licensing application is awaiting approval. Services begin only when all required approvals are in place. This website is not monitored for emergencies; call 911 for urgent help.</div>
+    <div class="notice page-notice"><strong>Important:</strong> a conversation does not guarantee service availability, coverage, or authorization. Loving Arms Home Care, SPC is fully licensed, and services begin only when the right fit, schedule, and any applicable care requirements are in place. This website is not monitored for emergencies; call 911 for urgent help.</div>
   </div>
 </section>
 

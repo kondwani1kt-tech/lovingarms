@@ -31,7 +31,7 @@
         </article>
       @endforeach
     </div>
-    <div class="notice page-notice"><strong>Before care begins:</strong> our licensing application is awaiting approval. Services start only when required approvals, registrations, staffing and authorizations are in place. We do not provide skilled nursing or medical treatment.</div>
+    <div class="notice page-notice"><strong>Before care begins:</strong> Loving Arms Home Care, SPC is fully licensed. Services start only when the right fit, schedule, and any applicable authorizations or care requirements are in place. We do not provide skilled nursing or medical treatment.</div>
   </div>
 </section>
 

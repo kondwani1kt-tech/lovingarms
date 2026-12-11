@@ -25,7 +25,7 @@
         </article>
       @endforeach
     </div>
-    <div class="notice page-notice">These standards describe how we approach conversations and planning. They are not a guarantee of service availability, coverage or authorization. Our licensing application is awaiting approval.</div>
+    <div class="notice page-notice">These standards describe how we approach conversations and planning. They are not a guarantee of service availability, coverage, or authorization. Loving Arms Home Care, SPC is fully licensed, and services begin only when the right fit and requirements are confirmed.</div>
   </div>
 </section>
 

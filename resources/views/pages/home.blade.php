@@ -42,7 +42,7 @@
         <a class="btn btn-primary" href="{{ route('contact') }}">Request a consultation</a>
         <a class="btn btn-outline-light" href="{{ route('services') }}">Explore services</a>
       </div>
-      <div class="hero-footnote">Licensing application awaiting approval Â· Emergencies: call 911</div>
+      <div class="hero-footnote">Fully licensed in Washington • Emergencies: call 911</div>
     </div>
   </div>
 </section>
@@ -162,7 +162,7 @@
   <div class="trust-item" data-reveal data-tilt><strong>Listen first</strong><span>Routines, preferences and goals</span></div>
   <div class="trust-item" data-reveal data-tilt><strong>Plan together</strong><span>Families included in decisions</span></div>
   <div class="trust-item" data-reveal data-tilt><strong>Clear updates</strong><span>Agreed contacts and communication</span></div>
-  <div class="trust-item" data-reveal data-tilt><strong>Licensing pending</strong><span>Application submitted, awaiting approval</span></div>
+  <div class="trust-item" data-reveal data-tilt><strong>Fully licensed</strong><span>Washington non-medical home care agency</span></div>
 </div>
 
 <section id="services">
@@ -201,7 +201,7 @@
       <div class="process-item" data-reveal data-tilt><div class="process-num">03</div><h3>Agree on a plan</h3><p>Schedule, caregiver match and service terms are reviewed with the client or authorized representative.</p></div>
       <div class="process-item" data-reveal data-tilt><div class="process-num">04</div><h3>Review and adjust</h3><p>Once a service begins, agreed communication and regular reviews keep the plan aligned with changing needs.</p></div>
     </div>
-    <div class="notice page-notice" data-reveal>A conversation does not guarantee availability, coverage or authorization. Our licensing application is awaiting approval, and services begin only when all required approvals are in place.</div>
+    <div class="notice page-notice" data-reveal>A conversation does not guarantee availability or authorization. We are fully licensed and confirm the right fit, schedule, and any applicable care requirements before services begin.</div>
   </div>
 </section>
 

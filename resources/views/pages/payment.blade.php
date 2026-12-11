@@ -20,7 +20,7 @@
       <div class="eyebrow">Ways to ask</div>
       <h2>Let's talk through your options.</h2>
       <p>Ask about private-pay arrangements or whether Medicaid-funded services may be relevant to your circumstances. We will not represent a service as covered until participation and authorization are confirmed.</p>
-      <div class="notice amber">Medicaid coverage is not automatic. It generally depends on eligibility, assessment, authorization and provider participation. Our licensing application is awaiting approval, and we are not currently a Medicaid-participating provider.</div>
+      <div class="notice amber">Medicaid coverage is not automatic. It generally depends on eligibility, assessment, authorization and provider participation. Loving Arms Home Care, SPC is fully licensed, but we are not currently a Medicaid-participating provider and cannot represent services as covered until participation and authorization are confirmed.</div>
     </div>
     <div>
       <div class="eyebrow">What we can discuss</div>
